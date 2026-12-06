@@ -1,0 +1,71 @@
+{
+  "intercept": 0.6247452356016913,
+  "customer": {
+    "Dawiyat": -0.005386927823536226,
+    "Mobily": 0.026414157924523427,
+    "STC": -0.00566629797640407,
+    "Saudi Aramco": -0.05982548793173232,
+    "Saudi Electricity Company": 0.0029877524035561366,
+    "Zain KSA": 0.041476803403592555
+  },
+  "sku": {
+    "SM-144-DUCT": -0.01213871839207822,
+    "SM-24-FTTH": 0.0037420851314833863,
+    "SM-288-DUCT": -0.005586133038566373,
+    "SM-48-ADSS": 0.012219820596088915,
+    "SM-96-DUCT": 0.001762945703072455
+  },
+  "numeric": {
+    "d": 0.0,
+    "sin": 0.008960672605096602,
+    "cos": -0.0049876183317183595
+  },
+  "offset": -40.0,
+  "last": "2026-09-01",
+  "kpi": {
+    "actual": 16839,
+    "recommended": 9684,
+    "sold": 10151,
+    "actual_excess": 6688,
+    "recommended_excess": 223,
+    "actual_shortage": 0,
+    "recommended_shortage": 690,
+    "shortage_orders": 22,
+    "orders": 30,
+    "mae": 30.669786987380697,
+    "planning_mae": 57.166666666666664,
+    "monthly": [
+      {
+        "Month": "2026-04-01",
+        "Actual production": 2579,
+        "Recommended production": 1466
+      },
+      {
+        "Month": "2026-05-01",
+        "Actual production": 2700,
+        "Recommended production": 1576
+      },
+      {
+        "Month": "2026-06-01",
+        "Actual production": 2720,
+        "Recommended production": 1582
+      },
+      {
+        "Month": "2026-07-01",
+        "Actual production": 2870,
+        "Recommended production": 1684
+      },
+      {
+        "Month": "2026-08-01",
+        "Actual production": 3070,
+        "Recommended production": 1746
+      },
+      {
+        "Month": "2026-09-01",
+        "Actual production": 2900,
+        "Recommended production": 1630
+      }
+    ]
+  },
+  "model": "Ridge withdrawal ratio + lower-tail planning adjustment"
+}
